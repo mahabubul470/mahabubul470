@@ -4,7 +4,7 @@
 <a href="https://codeforces.com/profile/de_code" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codeforces.svg" alt="de_code" height="30" width="40" /></a>
 <a href="https://www.leetcode.com/mahabubul470" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="mahabubul470" height="30" width="40" /></a>
 <a href="https://www.hackerearth.com/@mahabubul470" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerearth.svg" alt="@mahabubul470" height="30" width="40" /></a>
-</p>
+<!-- </p>
   <h3 align="left">Languages and Tools:</h3>
   <p align="left">
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> 
@@ -17,7 +17,7 @@
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/>   
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> 
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40"       height="40"/> 
-</p>
+</p> -->
 <p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=mahabubul470&show_icons=true&locale=en&layout=compact" alt="mahabubul470" /></p>
 <p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=mahabubul470&show_icons=true&locale=en" alt="mahabubul470" /></p>
 <p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=mahabubul470&" alt="mahabubul470" /></p>
