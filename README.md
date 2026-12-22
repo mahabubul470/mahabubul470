@@ -2,7 +2,7 @@
 
 Software engineer based in Copenhagen. I build backend systems and cloud infrastructure, mostly in Python, TypeScript and Rust.
 
-I have over three years of experience across fintech, AI and IoT. Most recently I was the primary backend engineer on Moneybag, a payment gateway in Bangladesh, where I integrated 11 payment processors (cards, mobile wallets and internet banking) and ran PostgreSQL on a Patroni cluster across three data centers.
+I have over three years of experience across fintech, AI and IoT. Most recently I was the primary backend engineer on Moneybag, a payment gateway in Bangladesh, where I ran PostgreSQL on a Patroni cluster across three data centers.
 
 I am now doing an MSc in Quantum Information Science at the University of Copenhagen and DTU, and I have a background in computer vision research.
 
